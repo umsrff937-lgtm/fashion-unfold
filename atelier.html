@@ -4,73 +4,285 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f7f5f0">
-<title>Fashion Unfold - Virtual Dressing Atelier</title>
+<title>Fashion Unfold | Virtual Dressing Atelier</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f7f5f0;--ink:#1a1a1a;--metal:#8c827a;--line:#d9d3c9;--soft:#ece8df;--bronze:#79654a;--serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 var(--sans)}button,a,input{font:inherit}button{border:0;background:none;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible,canvas:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}button:disabled{opacity:.45;cursor:default}a{color:inherit;text-decoration:none}h1,h2,h3,p,figure{margin:0}button,select{touch-action:manipulation}.wrap{max-width:1530px;margin:auto;padding-inline:clamp(18px,3.8vw,65px)}.small,.eyebrow,.serial{font:600 10px/1.45 var(--sans);letter-spacing:.15em;text-transform:uppercase}.mut{color:#686158}.row{display:flex;align-items:center;gap:10px}.spread{justify-content:space-between}.icon{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
-.announcement{background:var(--ink);color:#eae4d8;text-align:center;font-size:10px;letter-spacing:.21em;text-transform:uppercase;padding:7px 12px}.mast{border-bottom:1px solid var(--line)}.mast .wrap{min-height:69px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{display:flex;align-items:center;gap:11px}.monogram{font:600 34px/.9 var(--serif);letter-spacing:-.16em;border-right:1px solid var(--metal);padding-right:14px}.wordmark{display:block;font:600 17px/1 var(--serif);letter-spacing:.13em}.wordmark small{display:block;font:500 9px/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--bronze);margin-top:5px}.mast nav{display:flex;gap:25px;font-size:12px}.mast nav a:hover,.textbtn:hover{text-decoration:underline;text-underline-offset:4px}.bagbtn{border:1px solid var(--line);border-radius:30px;padding:8px 13px;display:inline-flex;gap:8px;align-items:center}.bagbtn b{font-size:11px;border-radius:50%;background:var(--ink);color:white;min-width:19px;height:19px;display:grid;place-items:center}
-.intro{display:flex;justify-content:space-between;align-items:end;gap:16px;padding-block:27px 21px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--bronze)}h1{font:500 clamp(38px,4.4vw,71px)/.99 var(--serif);letter-spacing:-.046em;margin:6px 0}h1 i{font-weight:500}.intro p{font-size:13px;color:#665f55}.toggle{display:flex;flex:none;gap:3px;padding:3px;border:1px solid var(--line);border-radius:28px}.toggle button{padding:10px 16px;border-radius:22px;font-size:12px}.toggle .on,.size.on{background:var(--ink);color:var(--paper)}.studio{display:grid;grid-template-columns:minmax(210px,.93fr) minmax(290px,1.58fr) minmax(240px,1fr);align-items:start;gap:clamp(16px,2.1vw,37px);padding-block:23px 29px}.studio>*{min-width:0}.sectionhead{display:flex;align-items:center;gap:9px;margin-bottom:10px}.num{font:italic 18px var(--serif);color:var(--bronze)}.sectionhead:after{content:'';flex:1;border-bottom:1px solid var(--line)}h2{font:600 clamp(27px,2.15vw,38px)/1.03 var(--serif);letter-spacing:-.026em}.railside .lead,.quiet{font-size:12px;line-height:1.55;color:#686158}.lead{margin-top:7px}.tabs{display:flex;align-items:stretch;border-bottom:1px solid var(--line);margin-top:18px}.tabs button{flex:1;min-height:42px;padding:5px 4px;font-size:11px;border-bottom:2px solid transparent}.tabs button.on{border-color:var(--ink);font-weight:700}.cabinet{position:relative;margin:18px -4px 0}.rod{position:absolute;height:5px;left:0;right:0;top:15px;border-radius:5px;background:linear-gradient(#665f59,#e7e4db 42%,#a79e90 62%,#746a60);box-shadow:0 2px 2px #30261732}.rod:before,.rod:after{content:'';position:absolute;top:-3px;width:8px;height:11px;border-radius:50%;background:linear-gradient(90deg,#776e62,#dbd6ca,#8d8272)}.rod:before{left:0}.rod:after{right:0}.rack{display:flex;gap:5px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 5px 12px;scrollbar-width:thin;scrollbar-color:#aca091 transparent}.hanger{flex:0 0 104px;min-width:0;scroll-snap-align:start;position:relative;padding:0 0 8px;border-bottom:1px solid transparent;border-radius:0;text-align:center}.hanger svg{display:block;width:100%;height:171px;overflow:visible;transform-origin:50% 16px;transition:transform .27s}.hanger:hover svg{transform:rotate(-2deg) translateY(2px)}.hanger.picked{border-bottom-color:var(--bronze)}.hanger.picked svg{animation:swing .45s ease-out}.hanger .hname{display:block;font:600 17px/1.06 var(--serif);min-height:36px;margin:3px 3px 5px}.hanger .hstate{font-size:9px;text-transform:uppercase;letter-spacing:.1em;color:#736954}.hanger.picked .hstate{color:#433926;font-weight:700}@keyframes swing{0%{transform:rotate(0)}35%{transform:translateY(4px) rotate(3deg)}70%{transform:rotate(-1.5deg)}100%{transform:rotate(0)}}
-.rackfoot{display:flex;align-items:center;justify-content:space-between;margin:7px 0 16px}.round{width:35px;height:35px;display:inline-grid;place-items:center;border:1px solid var(--line);border-radius:50%;font-size:16px}.textbtn{font-size:12px;border-bottom:1px solid var(--metal);padding:2px 0}.atelierNote{border-top:1px solid var(--line);padding-top:15px;margin-top:15px}.atelierNote p{font:italic 21px/1.15 var(--serif);margin:7px 0}.stage{position:relative}.stage .sectionhead{margin-bottom:4px}.selection{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;position:relative;z-index:2;pointer-events:none;min-height:22px}.selection span{background:#f7f5f0d9;border:1px solid #d9d2c6;border-radius:16px;padding:3px 8px;font-size:9px;color:#4c463e}
-.viewport{position:relative;height:clamp(354px,32.5vw,515px);isolation:isolate;overflow:visible}.architecture{position:absolute;inset:0 -4% -2%;width:108%;height:102%;z-index:-2;pointer-events:none;mask-image:linear-gradient(to right,transparent,#000 8%,#000 92%,transparent)}.floorShadow{position:absolute;width:37%;height:5%;left:31.5%;bottom:4.4%;z-index:-1;background:radial-gradient(ellipse,#554b3e52,transparent 66%);transform:skewX(-18deg)}#model{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y;outline-offset:-4px}.viewport.drag #model{cursor:grabbing}.swap{animation:change .26s ease-out}@keyframes change{from{opacity:.57}to{opacity:1}}.orbit{display:flex;align-items:center;justify-content:center;gap:8px;font-size:10px;color:#645e55}.orbit button{border:1px solid var(--line);border-radius:16px;min-height:32px;padding:4px 9px}.orbit button.on{background:var(--ink);color:#fff}.orbit .rotatekey{min-width:34px;font-size:16px}.poses{margin-top:12px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}.pose{padding:8px 3px 4px;font:500 12px/1.1 var(--serif);border-top:2px solid transparent;min-height:44px}.pose small{display:block;color:#766c60;font:500 8px var(--sans);letter-spacing:.13em;text-transform:uppercase;margin-bottom:3px}.pose.on{border-color:var(--ink);font-weight:700}.studioNote{text-align:center;font-size:10px;color:#716a61;margin-top:6px}
-.details h2{margin:9px 0 8px}.serial{color:#6e675f;font-size:9px}.swatches{display:flex;gap:7px;align-items:center;margin:8px 0 13px}.swatches i{display:inline-block;width:17px;height:17px;background:var(--sw);border:1px solid #54432f4d;border-radius:50%}.specs{margin:0}.specs div{border-top:1px solid var(--line);padding:8px 0}.specs dt,.label{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.13em;color:#726a5f}.specs dd{margin:2px 0 0;font-size:12px}.sizes{display:flex;gap:6px;margin:5px 0 12px}.size{border:1px solid var(--line);min-height:35px;min-width:37px;font-size:12px}.sumline{display:flex;justify-content:space-between;font-size:12px;margin:3px 0;gap:9px}.total{border-top:1px solid var(--line);padding-top:9px;margin-top:8px;align-items:baseline}.total b{font:600 25px var(--serif)}.cta{background:var(--ink);color:#fbf9f4;width:100%;padding:13px 10px;display:flex;align-items:center;justify-content:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.02em}.cta:hover{background:#443c32}.ctaBox{position:sticky;bottom:8px;margin-top:10px;z-index:2}.message{color:#436044;font-size:12px;margin-top:5px;min-height:18px}.message button{font-size:inherit;text-decoration:underline}.dock{display:none}.bagarea{border-top:1px solid var(--line);padding:21px 0 32px}.bagarea[hidden],.checkout[hidden]{display:none}.bagrow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:12px 0}.bagrow h3{font:600 22px var(--serif)}.bagrow small{color:#685f55}.qty{display:flex;align-items:center;gap:8px}.checkout{padding:14px;background:var(--soft);margin-top:12px}.checkout .cta{width:auto}.footer{border-top:1px solid var(--line);padding:17px 0 21px;color:#6b6359;font-size:11px}.footer .wrap{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.footer em{font:italic 16px var(--serif)}
-@media(min-width:1450px){.hanger{flex-basis:118px}.hanger svg{height:192px}}
-@media(max-width:940px) and (min-width:761px){.wrap{padding-inline:15px}.studio{grid-template-columns:minmax(165px,.82fr) minmax(246px,1.25fr) minmax(195px,.92fr);gap:13px}.hanger{flex-basis:88px}.hanger svg{height:148px}.selection span{font-size:8px}.orbit{gap:3px}}
-@media(max-width:760px){.wrap{padding-inline:17px}.mast .wrap{min-height:52px}.mast nav{display:none}.wordmark{font-size:14px}.monogram{font-size:29px}.announcement{font-size:8px}.intro{display:block;padding-block:14px 10px}.intro h1{font-size:38px}.intro p{font-size:11px}.intro .eyebrow{font-size:8px}.toggle{margin-top:9px;width:max-content}.toggle button{padding:7px 13px;font-size:11px}.studio{display:flex;flex-direction:column;padding-top:11px;gap:23px}.stage{order:0;width:100%}.railside{order:1;width:100%}.details{order:2;width:100%}.stage .sectionhead{display:none}.viewport{height:clamp(297px,43svh,420px)}.selection{min-height:19px}.studioNote{display:none}.poses{margin-top:7px}.pose{font-size:13px;min-height:37px;padding:5px 2px}.hanger{flex-basis:103px}.hanger svg{height:162px}.cabinet{margin-top:10px}.tabs{margin-top:10px}.atelierNote{display:none}.railside h2,.details h2{font-size:33px}.details .ctaBox{position:static}.dock{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;align-items:center;gap:13px;justify-content:space-between;padding:8px 16px max(8px,env(safe-area-inset-bottom));background:#f7f5f0f7;border-top:1px solid var(--line)}.dock small{font:600 8px var(--sans);letter-spacing:.09em;text-transform:uppercase;display:block}.dock strong{font:600 22px var(--serif);white-space:nowrap}.dock .cta{width:auto;flex:1;max-width:325px;min-height:41px}.footer{padding-bottom:85px}.bagarea,.details{scroll-margin-bottom:82px}.bagarea h2{font-size:31px}.toastdock{display:block;font:500 10px var(--sans);color:#4c6547}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+:root{--paper:#f7f5f0;--ink:#1a1a1a;--metal:#8c827a;--line:#d9d3c9;--soft:#ece8df;--bronze:#79654a;--mut:#686158;--serif:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 var(--sans)}
+[hidden]{display:none!important}
+button,a,input{font:inherit}
+button{border:0;background:none;color:inherit;cursor:pointer;touch-action:manipulation}
+button:focus-visible,a:focus-visible,canvas:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+button:disabled{opacity:.48;cursor:default}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1530px;margin:auto;padding-inline:clamp(18px,3.8vw,65px)}
+.eye,.serial,.label{font:600 10px/1.45 var(--sans);letter-spacing:.15em;text-transform:uppercase}
+.eye,.serial,.label{color:var(--bronze)}
+.announcement{background:var(--ink);color:#eae4d8;text-align:center;font-size:10px;letter-spacing:.21em;text-transform:uppercase;padding:7px 12px}
+.mast{border-bottom:1px solid var(--line)}
+.mast .wrap,.row{display:flex;align-items:center;gap:12px}
+.mast .wrap{min-height:65px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.mono{font:600 34px/.9 var(--serif);letter-spacing:-.14em;border-right:1px solid var(--metal);padding-right:15px}
+.wordmark{font:600 17px/1 var(--serif);letter-spacing:.13em}
+.wordmark small{display:block;font:500 9px/1 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--bronze);margin-top:6px}
+.nav{display:flex;gap:23px;font-size:12px}
+.nav a:hover,.textbtn:hover{text-decoration:underline;text-underline-offset:4px}
+.bagbtn,.pillbtn{border:1px solid var(--line);border-radius:30px;padding:8px 12px;font-size:12px}
+.bagbtn b{display:inline-grid;place-items:center;background:var(--ink);color:white;border-radius:50%;min-width:19px;height:19px;font-size:11px}
+.intro{display:flex;align-items:end;justify-content:space-between;gap:16px;padding-block:24px 20px;border-bottom:1px solid var(--line)}
+h1{font:500 clamp(38px,4.4vw,71px)/1 var(--serif);letter-spacing:-.046em;margin:6px 0}
+h2{font:600 clamp(27px,2.15vw,38px)/1.04 var(--serif);letter-spacing:-.026em}
+.intro p,.quiet{color:var(--mut);font-size:12px}
+.toggle{display:flex;flex:none;gap:3px;padding:3px;border:1px solid var(--line);border-radius:28px}
+.toggle button{padding:9px 15px;border-radius:24px;font-size:12px}
+.toggle .on,.sizes .on,.orbit .on,.photoTools .on{background:var(--ink);color:var(--paper)}
+.notice{background:var(--soft);padding:9px 12px;margin-top:10px;color:#524a3e;font-size:12px}
+.studio{display:grid;grid-template-columns:minmax(200px,.93fr) minmax(285px,1.58fr) minmax(220px,1fr);align-items:start;gap:clamp(15px,2vw,35px);padding-block:23px 29px}
+.studio>*{min-width:0}
+.secHead{display:flex;align-items:center;gap:9px;margin-bottom:9px}
+.secHead i{font:italic 18px var(--serif);color:var(--bronze)}
+.secHead:after{content:"";flex:1;border-bottom:1px solid var(--line)}
+.tabs{display:flex;border-bottom:1px solid var(--line);margin-top:16px}
+.tabs button{flex:1;padding:6px 3px;min-height:40px;font-size:11px;border-bottom:2px solid transparent}
+.tabs .on{border-color:var(--ink);font-weight:700}
+.cabinet{position:relative;margin:14px -3px 0}
+.rod{position:absolute;left:0;right:0;top:14px;height:5px;border-radius:4px;background:linear-gradient(#665f59,#e7e4db 42%,#a79e90 62%,#746a60);box-shadow:0 2px 2px #30261732}
+.rod:before,.rod:after{content:"";position:absolute;top:-3px;width:8px;height:11px;border-radius:50%;background:linear-gradient(90deg,#776e62,#dbd6ca,#8d8272)}
+.rod:after{right:0}
+.rack{display:flex;gap:5px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 4px 9px;scrollbar-width:thin;scrollbar-color:#aca091 transparent}
+.hanger{position:relative;flex:0 0 105px;min-width:0;text-align:center;border-bottom:1px solid transparent;scroll-snap-align:start;padding:0 0 7px}
+.hanger svg{width:100%;height:165px;display:block;transform-origin:50% 15px;transition:transform .25s}
+.hanger:hover svg{transform:rotate(-2deg) translateY(2px)}
+.hanger.on{border-color:var(--bronze)}
+.hanger.on svg{animation:swing .42s ease-out}
+@keyframes swing{35%{transform:rotate(3deg) translateY(3px)}70%{transform:rotate(-1.5deg)}}
+.hname{display:block;font:600 17px/1.08 var(--serif);margin:2px 1px 4px;min-height:35px;overflow-wrap:anywhere}
+.hstate{font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:#736954}
+.rackfoot{display:flex;align-items:center;justify-content:space-between;margin:8px 0 12px}
+.round{width:35px;height:35px;border:1px solid var(--line);border-radius:50%;font-size:16px}
+.textbtn{font-size:12px;border-bottom:1px solid var(--metal);padding:2px 0}
+.stylist{border-top:1px solid var(--line);padding-top:14px;margin-top:16px}
+.stylist p{font:italic 21px/1.18 var(--serif);margin-top:5px}
+.pills,.photoTools,.orbit{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px}
+.pills{min-height:21px}
+.pills span{font-size:9px;padding:3px 8px;border:1px solid var(--line);border-radius:20px}
+.viewport{position:relative;isolation:isolate;height:clamp(356px,33vw,508px);overflow:hidden}
+.arch{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-2}
+.shadow{position:absolute;bottom:4.8%;left:31%;width:38%;height:5%;z-index:-1;background:radial-gradient(ellipse,#51483a4d,transparent 66%)}
+#model{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y;outline-offset:-4px}
+#model.dragging{cursor:grabbing}
+#realPic{position:absolute;inset:0;margin:auto;width:100%;height:100%;object-fit:contain}
+.swap{animation:change .24s ease-out}
+@keyframes change{from{opacity:.58}to{opacity:1}}
+.orbit,.photoTools{font-size:10px;color:var(--mut);margin-top:5px}
+.orbit button,.photoTools button{border:1px solid var(--line);border-radius:18px;min-height:32px;padding:4px 9px}
+.poses{display:grid;grid-template-columns:repeat(3,1fr);margin-top:10px;border-top:1px solid var(--line)}
+.pose{padding:7px 2px 5px;border-top:2px solid transparent;font:600 13px/1.1 var(--serif);min-height:40px}
+.pose small{display:block;font:500 8px var(--sans);letter-spacing:.12em;color:var(--mut);margin-bottom:3px}
+.pose.on{border-color:var(--ink)}
+.studioNote{text-align:center;color:var(--mut);font-size:10px;margin-top:6px}
+.details h2{margin:8px 0;overflow-wrap:anywhere}
+.swatches{display:flex;align-items:center;gap:7px;margin:8px 0 12px}
+.swatches i{width:16px;height:16px;border-radius:50%;border:1px solid #54432f45}
+.specs{margin:0 0 8px}
+.specs div{border-top:1px solid var(--line);padding:8px 0}
+.specs dt{font-size:9px;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:var(--mut)}
+.specs dd{margin:2px 0 0;font-size:12px}
+.sizes{display:flex;gap:6px;margin:4px 0 10px}
+.sizes button{min-width:37px;min-height:35px;border:1px solid var(--line);font-size:12px}
+.sumline{display:flex;justify-content:space-between;gap:8px;font-size:12px;margin:4px 0}
+.total{border-top:1px solid var(--line);margin-top:8px;padding-top:8px;align-items:baseline}
+.total b{font:600 24px var(--serif)}
+.cta{width:100%;background:var(--ink);color:#fbf9f4;padding:13px 10px;font-weight:600;font-size:12px;text-align:center}
+.cta:hover{background:#413a31}
+.ctaBox{position:sticky;bottom:8px;margin:11px 0 5px}
+.message{color:#426044;font-size:12px;min-height:17px}
+.dock{display:none}
+.bagarea{border-top:1px solid var(--line);padding:20px 0 34px}
+.bagrow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:12px 0}
+.bagrow h3{font:600 22px var(--serif)}
+.review{padding:14px;background:var(--soft);margin-top:10px}
+.review .cta{width:auto;margin-top:8px}
+.footer{border-top:1px solid var(--line);padding:16px 0 20px;font-size:11px;color:var(--mut)}
+.footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.footer em{font:italic 16px var(--serif)}
+@media(min-width:1450px){.hanger{flex-basis:118px}.hanger svg{height:189px}}
+@media(min-width:761px) and (max-width:940px){.wrap{padding-inline:15px}.studio{grid-template-columns:minmax(155px,.8fr) minmax(235px,1.24fr) minmax(185px,.91fr);gap:12px}.hanger{flex-basis:90px}.hanger svg{height:146px}}
+@media(max-width:760px){
+.wrap{padding-inline:16px}.mast .wrap{min-height:52px}.nav{display:none}.mono{font-size:29px}.wordmark{font-size:14px}.announcement{font-size:8px}
+.intro{display:block;padding-block:13px 10px}.intro h1{font-size:38px}.intro p{font-size:11px}.toggle{margin-top:8px;width:max-content}.toggle button{padding:7px 13px}
+.studio{display:flex;flex-direction:column;gap:22px;padding-top:11px}.stage{order:0;width:100%}.railside{order:1;width:100%}.details{order:2;width:100%}.stage .secHead,.studioNote,.stylist{display:none}
+.viewport{height:340px;height:clamp(292px,44svh,415px)}.poses{margin-top:6px}.pose{min-height:35px}.cabinet{margin-top:9px}.tabs{margin-top:8px}
+.details .ctaBox{position:static}.dock{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f7f5f0f7;border-top:1px solid var(--line);padding:8px 16px max(8px,env(safe-area-inset-bottom))}
+.dock small{display:block;text-transform:uppercase;font-size:8px;letter-spacing:.1em}.dock b{white-space:nowrap;font:600 21px var(--serif)}.dock .cta{flex:1;max-width:320px}.dockMsg{display:block;font-size:10px;color:#426044}.footer{padding-bottom:84px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="announcement">Fashion Unfold &nbsp; / &nbsp; The private dressing studio</div>
-<header class="mast"><div class="wrap"><a class="brand" href="#atelier" aria-label="Fashion Unfold - Virtual Dressing Atelier"><span class="monogram">FU</span><span class="wordmark">FASHION UNFOLD<small>Virtual Dressing Atelier</small></span></a><nav aria-label="Atelier navigation"><a href="#atelier">The atelier</a><a href="#wardrobe">Wardrobe</a><a href="#details">Look notes</a></nav><button class="bagbtn" data-act="bag"><svg class="icon" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Zm4 1V6a3 3 0 0 1 6 0v3"/></svg> Bag <b id="count">0</b></button></div></header>
+<header class="mast">
+  <div class="wrap">
+    <a class="brand" href="./index.html" aria-label="Back to Fashion Unfold shop">
+      <span class="mono">FU</span><span class="wordmark">FASHION UNFOLD<small>Virtual Dressing Atelier</small></span>
+    </a>
+    <nav class="nav"><a href="./index.html">Shop</a><a href="#wardrobe">Wardrobe</a><a href="#details">Look notes</a></nav>
+    <button id="topAction" class="bagbtn">Demo bag <b id="count">0</b></button>
+  </div>
+</header>
 <main class="wrap" id="atelier">
-<section class="intro"><div><div class="eyebrow">An interactive study in cloth &amp; drape &nbsp; / &nbsp; No. 01</div><h1>The Dressing <i>Atelier.</i></h1><p>Choose from the rail. Turn the mannequin. Make the look yours.</p></div><div class="toggle" aria-label="Choose studio"><button data-g="men" class="on" aria-pressed="true">Men’s Studio</button><button data-g="women" aria-pressed="false">Women’s Studio</button></div></section>
-<div class="studio">
-<aside class="railside" id="wardrobe"><div class="sectionhead"><span class="num">01</span><span class="small">The wardrobe</span></div><h2>The hanging rail</h2><p class="lead">Tap a hanger to wear the piece.</p><div id="tabs" class="tabs" aria-label="Wardrobe categories"></div><div class="cabinet"><div class="rod"></div><div class="rack" id="rack" aria-label="Scrollable clothing rack"></div></div><div class="rackfoot"><span class="serial" id="railcount"></span><div><button class="round" data-act="railprev" aria-label="Scroll rack left">‹</button> <button class="round" data-act="railnext" aria-label="Scroll rack right">›</button></div></div><button class="textbtn" id="layerBtn" data-act="layer">Style without a shawl</button><div class="atelierNote"><span class="eyebrow">The stylist’s note</span><p id="stylist"></p></div></aside>
-<section class="stage" id="stage" aria-label="Live three dimensional dressing stage"><div class="sectionhead"><span class="num">02</span><span class="small">The courtyard</span></div><div id="pills" class="selection"></div>
-<div class="viewport" id="viewport">
-<svg class="architecture" viewBox="0 0 480 510" preserveAspectRatio="none" aria-hidden="true">
-<defs>
-<linearGradient id="stone" x2=".9" y2="1"><stop stop-color="#e8e0d1"/><stop offset=".52" stop-color="#f4efe4"/><stop offset="1" stop-color="#e8e1d5"/></linearGradient>
-<linearGradient id="recess" x2="1" y2=".6"><stop stop-color="#d8cdbb"/><stop offset=".32" stop-color="#efe8da"/><stop offset="1" stop-color="#f7f5f0"/></linearGradient>
-<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".10" stop-color="#fff"/><stop offset=".85" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<mask id="air"><rect width="480" height="510" fill="url(#mist)"/></mask>
-<pattern id="jaali" width="13" height="18" patternUnits="userSpaceOnUse"><path d="M6.5 0 13 9 6.5 18 0 9Z" stroke="#a79a84" stroke-width=".65" fill="none"/></pattern>
-<path id="arch" d="M65 452V175q0-32 26-39-2-25 22-30 0-22 24-25 8-23 33-25 15-22 34-22 20-18 36-29 16 11 36 29 19 0 34 22 25 2 33 25 24 3 24 25 24 5 22 30 26 7 26 39v277Z"/>
-</defs>
-<g mask="url(#air)"><rect width="480" height="510" fill="url(#stone)"/><use href="#arch" fill="url(#recess)" stroke="#c9bcaa" stroke-width="2"/><use href="#arch" transform="translate(10 13) scale(.958 .971)" fill="none" stroke="#fffaf1" stroke-width="5"/><path d="M8 450V217q17-39 34 0v233zM440 450V217q17-39 34 0v233z" fill="url(#jaali)" opacity=".7"/><path d="M15 410 419 100l30 3L52 430zM0 372 397 66l12 4L0 395z" fill="#fff9eb" opacity=".29"/><path d="M0 451h480v59H0z" fill="#e9e2d5"/><path d="M0 452h480M0 475h480M80 510l80-58m135 0 71 58m25-58 78 46" stroke="#cec3b1" fill="none" opacity=".52"/></g></svg>
-<div class="floorShadow"></div><canvas id="model" tabindex="0" role="img" aria-label="Live 3D mannequin. Drag or use left and right arrow keys to rotate."></canvas></div>
-<div class="orbit"><button class="rotatekey" data-act="turnL" aria-label="Rotate left">↶</button><span>Drag to turn · 360°</span><button class="rotatekey" data-act="turnR" aria-label="Rotate right">↷</button><button data-act="spin" id="spin" aria-pressed="false">Auto turn</button><button data-act="front" aria-label="Return to pose's starting angle">Recenter</button></div>
-<div class="poses" id="poses" aria-label="Editorial poses"></div><p class="studioNote">One mannequin. Two layers. A different look from every angle.</p></section>
-<aside class="details" id="details"><div class="sectionhead"><span class="num">03</span><span class="small">Look notes</span></div><div id="info"></div><div class="ctaBox"><button class="cta" data-act="add">Add Complete Look To Bag <span aria-hidden="true">↗</span></button></div><div id="msg" class="message" role="status" aria-live="polite"></div><p class="quiet">Atelier prototype · sample pieces &amp; prices.</p></aside>
-</div>
-<section class="bagarea" id="bag" hidden aria-label="Your styling bag"></section>
+  <section class="intro">
+    <div><span class="eye">An interactive study in cloth &amp; drape / No. 01</span>
+      <h1>The Dressing <i>Atelier.</i></h1>
+      <p>Choose from the rail. Turn the mannequin. Make the look yours.</p>
+    </div>
+    <div id="studios" class="toggle" aria-label="Choose studio">
+      <button data-g="men">Men’s Studio</button><button data-g="women">Women’s Studio</button>
+    </div>
+  </section>
+  <div id="notice" class="notice" hidden></div>
+  <div class="studio">
+    <aside class="railside" id="wardrobe">
+      <div class="secHead"><i>01</i><span class="eye">The wardrobe</span></div>
+      <h2>The hanging rail</h2><p class="quiet">Tap a hanger to wear the piece.</p>
+      <div class="tabs" id="tabs"></div>
+      <div class="cabinet"><div class="rod"></div><div class="rack" id="rack"></div></div>
+      <div class="rackfoot"><span class="serial" id="railNo"></span><div>
+        <button class="round" data-a="prev" aria-label="Scroll rail left">‹</button>
+        <button class="round" data-a="next" aria-label="Scroll rail right">›</button>
+      </div></div>
+      <button id="layer" class="textbtn" data-a="layer"></button>
+      <div class="stylist"><span class="eye">The stylist’s note</span><p id="stylist"></p></div>
+    </aside>
+
+    <section class="stage" aria-label="Live dressing mannequin">
+      <div class="secHead"><i>02</i><span class="eye">The courtyard</span></div>
+      <div class="pills" id="pills"></div>
+      <div class="viewport" id="stage">
+        <svg class="arch" viewBox="0 0 480 510" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="stone" x2="1" y2=".8"><stop stop-color="#e6dece"/><stop offset=".55" stop-color="#f2ebdf"/><stop offset="1" stop-color="#e5ddcf"/></linearGradient>
+            <linearGradient id="recess" x2="1" y2=".6"><stop stop-color="#d7cab6"/><stop offset=".37" stop-color="#eee6d7"/><stop offset="1" stop-color="#f7f5f0"/></linearGradient>
+            <linearGradient id="fade" x2="0" y2="1"><stop stop-color="white" stop-opacity="0"/><stop offset=".1" stop-color="white"/><stop offset=".85" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+            <mask id="air"><rect width="480" height="510" fill="url(#fade)"/></mask>
+            <pattern id="jaali" width="13" height="18" patternUnits="userSpaceOnUse"><path d="M6.5 0 13 9 6.5 18 0 9Z" fill="none" stroke="#ab9e88" stroke-width=".65"/></pattern>
+            <path id="archway" d="M65 452V175q0-32 26-39-2-25 22-30 0-22 24-25 8-23 33-25 15-22 34-22 20-18 36-29 16 11 36 29 19 0 34 22 25 2 33 25 24 3 24 25 24 5 22 30 26 7 26 39v277Z"/>
+          </defs>
+          <g mask="url(#air)"><rect width="480" height="510" fill="url(#stone)"/><use href="#archway" fill="url(#recess)" stroke="#cbbda7" stroke-width="2"/>
+            <use href="#archway" transform="translate(10 13) scale(.958 .971)" fill="none" stroke="#fff9ee" stroke-width="4"/>
+            <path d="M8 450V217q17-39 34 0v233zM440 450V217q17-39 34 0v233z" fill="url(#jaali)"/>
+            <path d="M0 450h480v60H0z" fill="#e8e0d3"/><path d="M0 452h480M0 476h480M82 510l76-58m137 0 70 58" fill="none" stroke="#cfc2ad" opacity=".62"/>
+          </g>
+        </svg>
+        <div class="shadow"></div>
+        <canvas id="model" tabindex="0" role="img" aria-label="3D mannequin. Drag left or right to rotate."></canvas>
+        <img id="realPic" alt="" hidden>
+      </div>
+      <div id="photoTools" class="photoTools" hidden></div>
+      <div class="orbit" id="orbit">
+        <button data-a="left" aria-label="Rotate left">↶</button><span>Drag to turn · 360°</span>
+        <button data-a="right" aria-label="Rotate right">↷</button>
+        <button data-a="spin" id="spin" aria-pressed="false">Auto turn</button><button data-a="front">Recenter</button>
+      </div>
+      <div class="poses" id="poses"></div>
+      <p class="studioNote" id="stageNote"></p>
+    </section>
+
+    <aside class="details" id="details">
+      <div class="secHead"><i>03</i><span class="eye">Look notes</span></div>
+      <div id="info"></div>
+      <div class="ctaBox"><button class="cta action"></button></div>
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+      <p class="quiet" id="orderingNote"></p>
+    </aside>
+  </div>
+  <section class="bagarea" id="bag" hidden aria-label="Demo styling bag"></section>
 </main>
-<footer class="footer"><div class="wrap"><em>Tradition, woven in elegance.</em><span>Fashion Unfold · Digital atelier / 01</span><span>Private preview · no live orders</span></div></footer>
-<div class="dock"><div><small>Complete look</small><strong id="dockPrice"></strong><span class="toastdock" id="dockMsg"></span></div><button class="cta" data-act="add">Add Complete Look To Bag ↗</button></div>
+<footer class="footer"><div class="wrap"><em>Tradition, woven in elegance.</em><a href="./index.html">← Back to shop</a><span>Fashion Unfold · Digital atelier / 01</span></div></footer>
+<div class="dock"><div><small id="dockLabel">Complete look</small><b id="dockPrice"></b><span class="dockMsg" id="dockMsg"></span></div><button class="cta action"></button></div>
+<noscript>Atelier chalane ke liye JavaScript on karein. <a href="./index.html">Shop par wapas jayein.</a></noscript>
+
 <script>
-(()=>{
+(() => {
 'use strict';
-const $=s=>document.querySelector(s), TAU=Math.PI*2,PI=Math.PI, clamp=(x,a,b)=>Math.min(b,Math.max(a,x)),mix=(a,b,t)=>a+(b-a)*t, money=n=>'Rs. '+n.toLocaleString('en-PK');
-const item=(id,name,short,price,color,trim,fabric,cut,style)=>({id,name,short,price,color,trim,fabric,cut,style});
-const C={
-men:{suit:[
-item('M01','Charcoal Raw Silk Kurta','Charcoal Raw Silk',14000,'#353735','#b19a71','Slub-textured raw silk; fine tonal weave.','Straight kurta, band collar and tapered trousers.','kurta'),
-item('M02','Sage Jamawar Achkan','Sage Jamawar',18500,'#78816b','#c8b586','Botanical jacquard with antique-gold detailing.','Long structured achkan with a buttoned front.','achkan'),
-item('M03','Sand Cotton Kameez','Sand Cotton',9500,'#bfa98b','#8b7657','Matte cotton with a fine crossgrain.','Easy kameez with an open hem and straight trousers.','kameez')],
-shawl:[
-item('MS1','Ivory Border Pashmina','Ivory Pashmina',12000,'#e6d9bd','#987648','Fine-gauge pashmina-style weave; bronze border.','Single-shoulder fall with a fringed pallu.','pashmina'),
-item('MS2','Indigo Ajrak Chadar','Indigo Ajrak',8500,'#334658','#ba875d','Cotton with indigo and madder-inspired motifs.','Generous chadar with a patterned end panel.','ajrak'),
-item('MS3','Espresso Wool Shawl','Espresso Wool',10500,'#594237','#bb9c72','Brushed wool-style twill with a narrow selvedge.','Soft folded shoulder with a long back panel.','wool')]},
-women:{suit:[
-item('W01','Garnet Velvet Anarkali','Garnet Velvet',19800,'#713341','#c9a579','Velvet with fine zari-inspired vine detailing.','Fitted bodice, flared ankle-length Anarkali.','anarkali'),
-item('W02','Jade Silk Kalidar','Jade Kalidar',16500,'#356357','#c5aa72','Lustrous silk-style weave with scattered butis.','Panelled kalidar with a gently flared skirt.','kalidar'),
-item('W03','Champagne Straight Suit','Champagne Silk',14500,'#c9b699','#997851','Silk-blend finish with a tonal embroidered border.','Long straight kameez with narrow trousers.','straight')],
-shawl:[
-item('WS1','Champagne Zari Dupatta','Champagne Zari',7600,'#ddc8a5','#9a7446','Fine silk-style dupatta with tiny zari motifs.','Light shoulder drape with a scalloped-look border.','zari'),
-item('WS2','Plum Velvet Shawl','Plum Velvet',11500,'#604153','#caab81','Dense velvet-style pile with a floral jaal.','A fuller, broad-edged shoulder wrap.','jaal'),
-item('WS3','Ivory Booti Dupatta','Ivory Booti',6200,'#e7e0d0','#af936c','Soft voile-style weave with spaced booti motifs.','Narrow pleated shoulder and a long fall.','booti')]}}
-const labels={men:['Kurtas & Suits','Shawls & Chadars'],women:['Velvet Suits & Anarkalis','Embroidered Shawls & Dupattas']};
-const poseNames=['Frontal Classic','Walking Profile','Regal Shoulder Drape'],sizeList=['S','M','L','XL'];
-let g='men',tab='suit', S={men:{suit:0,shawl:0,pose:0,size:'M'},women:{suit:0
+
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c =>
+  ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rs = n => 'Rs '+Number(n).toLocaleString('en-PK',{maximumFractionDigits:2});
+const PI=Math.PI, TAU=2*PI;
+const clamp=(n,a,b)=>Math.min(b,Math.max(a,n));
+const mix=(a,b,t)=>a+(b-a)*t;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sizes=['S','M','L','XL'];
+const names=['Frontal Classic','Walking Profile','Regal Shoulder Drape'];
+const labels={
+  men:['Kurtas & Suits','Shawls & Chadars'],
+  women:['Velvet Suits & Anarkalis','Embroidered Shawls & Dupattas']
+};
+
+function item(id,name,short,price,color,trim,fabric,cut,style){
+  return {id,name,short,price,color,trim,fabric,cut,style};
+}
+const catalog={
+  men:{
+    suit:[
+      item('M01','Charcoal Raw Silk Kurta','Charcoal Raw Silk',14000,'#353735','#b19a71','Slub-textured raw silk; fine tonal weave.','Straight kurta, band collar and tapered trousers.','kurta'),
+      item('M02','Sage Jamawar Achkan','Sage Jamawar',18500,'#78816b','#c8b586','Botanical jacquard with antique-gold detailing.','Long structured achkan with a buttoned front.','achkan'),
+      item('M03','Sand Cotton Kameez','Sand Cotton',9500,'#bfa98b','#8b7657','Matte cotton with a fine crossgrain.','Easy kameez with an open hem.','kameez')
+    ],
+    shawl:[
+      item('MS1','Ivory Border Pashmina','Ivory Pashmina',12000,'#e6d9bd','#987648','Fine pashmina-style weave with a bronze border.','Single-shoulder fall with a fringed pallu.','pashmina'),
+      item('MS2','Indigo Ajrak Chadar','Indigo Ajrak',8500,'#334658','#ba875d','Indigo and madder-inspired cotton motifs.','Broad chadar with a patterned end panel.','ajrak'),
+      item('MS3','Espresso Wool Shawl','Espresso Wool',10500,'#594237','#bb9c72','Brushed wool-style twill.','Soft folded shoulder and a long back panel.','wool')
+    ]
+  },
+  women:{
+    suit:[
+      item('W01','Garnet Velvet Anarkali','Garnet Velvet',19800,'#713341','#c9a579','Velvet with fine zari-inspired detailing.','Fitted bodice and flared ankle-length skirt.','anarkali'),
+      item('W02','Jade Silk Kalidar','Jade Kalidar',16500,'#356357','#c5aa72','Lustrous silk-style weave with scattered butis.','Panelled kalidar with a gently flared skirt.','kalidar'),
+      item('W03','Champagne Straight Suit','Champagne Silk',14500,'#c9b699','#997851','Silk-blend finish with a tonal border.','Long straight kameez and narrow trousers.','straight')
+    ],
+    shawl:[
+      item('WS1','Champagne Zari Dupatta','Champagne Zari',7600,'#ddc8a5','#9a7446','Light silk-style dupatta with gold motifs.','Pleated shoulder and narrow border.','zari'),
+      item('WS2','Plum Velvet Shawl','Plum Velvet',11500,'#604153','#caab81','Velvet-style pile with a floral jaal.','Full shoulder wrap with broad edges.','jaal'),
+      item('WS3','Ivory Booti Dupatta','Ivory Booti',6200,'#e7e0d0','#af936c','Soft voile-style weave with spaced booti motifs.','A light fall with small woven borders.','booti')
+    ]
+  }
+};
+
+/* Existing shop integration: read only the public product selection. */
+const wanted=new URLSearchParams(location.search).get('piece') || '';
+const realUrl='./index.html'+(wanted?'?fu_detail='+encodeURIComponent(wanted):'');
+let pick=null,match=null;
+function photoURL(v){
+  if(typeof v!=='string'||!v)return '';
+  try{
+    const u=new URL(v,location.href);
+    return u.protocol==='https:' &&
+      (u.origin===location.origin||u.hostname.endsWith('.supabase.co')) ? u.href:'';
+  }catch{return ''}
+}
+if(wanted){
+  try{
+    const v=JSON.parse(sessionStorage.getItem('fu_atelier_pick_v1')||'null');
+    if(v && typeof v.id==='string' && v.id===wanted &&
+       typeof v.name==='string' && v.name.trim() &&
+       typeof v.price==='number' && Number.isFinite(v.price) && v.price>=0){
+      for(const g of ['men','women'])for(const k of ['suit','shawl']){
+        const i=catalog[g][k].findIndex(p=>p.id===v.shape);
+        if(i>=0)match={g,k,i};
+      }
+      if(match){
+        pick={
+          name:v.name.trim().slice(0,150),price:v.price,
+          color:/^#[0-9a-f]{6}$/i.test(v.color||'')?v.color:'',
+          photos:{}
+        };
+        for(const a of ['Front
